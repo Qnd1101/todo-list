@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+*.lock
+.eslintcache
+.parcel-cache
+coverage/
+vite.svg
+
+
